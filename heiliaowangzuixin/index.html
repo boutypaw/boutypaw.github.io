@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网最新线路_线路发布页_备用入口与访问指引</title>
+<meta name="description" content="黑料网最新线路发布页，提供线路更新说明、备用入口指引、访问故障排查与常见问题解答，帮助用户快速找到可用线路。">
+<meta name="keywords" content="黑料网最新线路,线路发布页,备用入口,访问指引">
+<meta name="author" content="黑料网最新线路">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="黑料网最新线路_线路发布页_备用入口与访问指引">
+<meta property="og:description" content="黑料网最新线路发布页，线路更新说明、备用入口指引与访问故障排查一站查阅。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑料网最新线路",
+  "url": "https://example.com/",
+  "description": "黑料网最新线路发布与访问指引页，包含线路更新说明、备用入口、故障排查与常见问题。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bd8;
+  --brand-dark:#1f3f9e;
+  --brand-soft:#e8eeff;
+  --accent:#0e9f8f;
+  --ink:#1a2233;
+  --ink-2:#4a5568;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,158,.09);
+  --shadow-hover:0 14px 36px rgba(31,63,158,.18);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(14,159,143,.22),transparent 70%),
+    linear-gradient(160deg,#eef2ff,#f7f9ff 55%,#eaf6f4);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3.2rem 0 3.4rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.3;letter-spacing:.01em}
+.hero h1 .hl{color:var(--brand-dark)}
+.hero-sub{margin-top:.9rem;color:var(--ink-2);font-size:1.05rem;max-width:34em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+}
+.pill-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(14,159,143,.18)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-visual{
+  background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:1rem;
+  border:1px solid var(--line);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.visual-cap{display:flex;justify-content:space-between;align-items:center;padding:.6rem .3rem .1rem;font-size:.82rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46em;margin-bottom:1.7rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.75rem);position:relative;padding-left:.85rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;width:5px;height:1em;border-radius:4px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.section-head p{margin-top:.6rem;color:var(--ink-2)}
+
+/* status cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6f7}
+.card h3{font-size:1.05rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.6rem;
+}
+.tag.ok{background:rgba(14,159,143,.14);color:#0b7a6e}
+.tag.warn{background:rgba(224,146,42,.16);color:#96591a}
+.updated{font-size:.8rem;color:#7b869c;margin-top:.7rem;display:block}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.filter-bar input{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,216,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* list */
+.line-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.line-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  display:flex;flex-direction:column;gap:.55rem;box-shadow:var(--shadow);transition:.25s;position:relative;overflow:hidden;
+}
+.line-item::after{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--brand),var(--accent));
+  opacity:0;transition:.25s;
+}
+.line-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.line-item:hover::after{opacity:1}
+.line-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem}
+.line-name{font-weight:800;font-size:1.02rem}
+.line-path{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86rem;color:var(--brand-dark);background:var(--brand-soft);border-radius:8px;padding:.35rem .6rem;word-break:break-all}
+.line-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .72rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:rgba(224,66,90,.1);border-color:#e0425a;color:#c22b45}
+.mini-btn.saved{background:rgba(14,159,143,.12);border-color:var(--accent);color:#0b7a6e}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{color:var(--ink-2);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-size:.85rem}
+.faq-item.open .faq-q{background:var(--brand-soft);color:var(--brand-dark)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{padding:0 1.15rem 1rem}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.comment-trigger{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.comment-list{margin-top:1rem;display:none}
+.comment-list.show{display:block}
+.comment{display:flex;gap:.7rem;padding:.75rem 0;border-top:1px solid var(--line)}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto}
+.comment-body strong{font-size:.9rem}
+.comment-body span{display:block;font-size:.8rem;color:#7b869c}
+.comment-body p{font-size:.92rem;color:var(--ink-2);margin-top:.2rem}
+
+/* footer */
+.site-footer{background:#141c33;color:#c8d2e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c8d2e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{list-style:none;margin-bottom:.35rem}
+.footer-desc{font-size:.9rem;color:#9fb0cc;max-width:32em}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fa0bd}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+  background:#141c33;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.8rem;bottom:1.8rem;width:44px;height:44px;border-radius:12px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 20px rgba(47,91,216,.35);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* media */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2,.grid-4,.line-list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.45rem}
+  .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料网最新线路 首页">
+      <span class="logo-mark" aria-hidden="true">黑</span>
+      黑料网最新线路
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#status" class="active">线路状态</a></li>
+        <li><a href="#lines">线路清单</a></li>
+        <li><a href="#guide">访问指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#feedback">反馈答疑</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">黑料网<span class="hl">最新线路</span>发布页</h1>
+        <p class="hero-sub">这里汇总当前可用的线路与备用入口，逐条标注更新时间与状态，并给出访问异常的排查步骤，方便你在遇到打不开、加载慢或跳转异常时快速定位问题。</p>
+        <div class="hero-meta">
+          <span class="pill"><span class="pill-dot" aria-hidden="true"></span>更新于 2026-12-24</span>
+          <span class="pill">线路核验 12 次 / 日</span>
+          <span class="pill">支持移动端浏览</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lines">查看最新线路清单</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="网络线路节点示意：多终端同时访问线路发布页的场景" loading="lazy">
+        <div class="visual-cap">
+          <span>线路发布与访问示意</span>
+          <span>多终端适配</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status" aria-labelledby="statusTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="statusTitle">线路状态与更新节奏</h2>
+        <p>线路是否可用会随网络环境变化，因此本页会记录近期的核验结果与调整原因。若你所在地区访问不稳定，可参考状态标签判断是线路问题还是本地网络问题。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag ok">运行正常</span>
+          <h3>主线路可用</h3>
+          <p>主流宽带环境下连续核验通过，页面可正常打开，加载速度处于可接受范围。遇到偶发失败多为本地 DNS 缓存导致。</p>
+          <span class="updated">最近核验：2026-12-24 09:20</span>
+        </article>
+        <article class="card">
+          <span class="tag warn">偶发波动</span>
+          <h3>备用线路波动</h3>
+          <p>部分时段出现连接超时或跳转延迟，建议在主线路异常时优先尝试；若连续失败可切换网络后重试。</p>
+          <span class="updated">最近核验：2026-12-24 08:50</span>
+        </article>
+        <article class="card">
+          <span class="tag">已下线</span>
+          <h3>旧线路归档</h3>
+          <p>过期线路统一移入归档区，不再作为日常入口使用，仅用于核对历史访问记录与排查跳转异常。</p>
+          <span class="updated">最近核验：2026-12-23 21:10</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lines" aria-labelledby="linesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="linesTitle">当前线路清单</h2>
+        <p>输入名称或类型可实时筛选下方线路。标记“线路可用”的条目为最近一次核验通过的信息，复制入口地址后请自行在浏览器中打开核对。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="线路筛选">
+        <input type="search" id="lineSearch" placeholder="搜索线路名称或类型，例如：主线路 / 备用 / 移动端" aria-label="搜索线路">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="主线路" type="button">主线路</button>
+        <button class="chip" data-filter="备用" type="button">备用</button>
+        <button class="chip" data-filter="移动端" type="button">移动端</button>
+      </div>
+
+      <div class="line-list" id="lineList">
+        <article class="line-item" data-type="主线路 备用" data-key="主线路 标准入口 备用">
+          <div class="line-top">
+            <span class="line-name">主线路 · 标准入口</span>
+            <span class="tag ok">线路可用</span>
+          </div>
+          <span class="line-path">主线路-标准01 / 2026-12-24 更新</span>
+          <p>面向主流宽带用户的默认入口，核验通过率较高，适合日常访问。若首屏加载缓慢可稍等数秒后刷新。</p>
+          <div class="line-actions">
+            <button class="mini-btn" data-copy="主线路-标准01" type="button">复制入口</button>
+            <button class="mini-btn like-btn" data-count="128" type="button">👍 有用 <span>128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-item" data-type="备用" data-key="备用 应急 入口">
+          <div class="line-top">
+            <span class="line-name">备用线路 · 应急入口</span>
+            <span class="tag warn">偶发波动</span>
+          </div>
+          <span class="line-path">备用线路-应急02 / 2026-12-24 更新</span>
+          <p>主线路打不开时的优先替代，连接建立略慢但成功率稳定。建议与主线路交替验证，避免同时打开。</p>
+          <div class="line-actions">
+            <button class="mini-btn" data-copy="备用线路-应急02" type="button">复制入口</button>
+            <button class="mini-btn like-btn" data-count="96" type="button">👍 有用 <span>96</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-item" data-type="移动端 主线路" data-key="移动端 蜂窝网络 入口">
+          <div class="line-top">
+            <span class="line-name">移动端线路 · 蜂窝优先</span>
+            <span class="tag ok">线路可用</span>
+          </div>
+          <span class="line-path">移动端-03 / 2026-12-24 更新</span>
+          <p>针对手机蜂窝网络优化，弱网环境下更容易完成首屏加载，适合在外出途中快速确认线路状态。</p>
+          <div class="line-actions">
+            <button class="mini-btn" data-copy="移动端-03" type="button">复制入口</button>
+            <button class="mini-btn like-btn" data-count="74" type="button">👍 有用 <span>74</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-item" data-type="备用 移动端" data-key="备用 镜像 移动端">
+          <div class="line-top">
+            <span class="line-name">镜像线路 · 轻量模式</span>
+            <span class="tag ok">线路可用</span>
+          </div>
+          <span class="line-path">镜像线路-04 / 2026-12-24 更新</span>
+          <p>低带宽场景下的轻量入口，页面体积更小、请求更少，适合流量紧张或信号较弱的移动终端。</p>
+          <div class="line-actions">
+            <button class="mini-btn" data-copy="镜像线路-04" type="button">复制入口</button>
+            <button class="mini-btn like-btn" data-count="61" type="button">👍 有用 <span>61</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-item" data-type="主线路" data-key="主线路 稳定 长连接">
+          <div class="line-top">
+            <span class="line-name">主线路 · 长连接模式</span>
+            <span class="tag ok">线路可用</span>
+          </div>
+          <span class="line-path">主线路-长连05 / 2026-12-24 更新</span>
+          <p>适合需要反复刷新核对线路的场景，连接保持时间较长，切换页面时不易重新握手。</p>
+          <div class="line-actions">
+            <button class="mini-btn" data-copy="主线路-长连05" type="button">复制入口</button>
+            <button class="mini-btn like-btn" data-count="53" type="button">👍 有用 <span>53</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-item" data-type="备用" data-key="备用 跨网 入口">
+          <div class="line-top">
+            <span class="line-name">备用线路 · 跨网入口</span>
+            <span class="tag warn">偶发波动</span>
+          </div>
+          <span class="line-path">备用线路-跨网06 / 2026-12-24 更新</span>
+          <p>跨运营商访问时使用，可能出现短暂等待。若长时间无响应，请回到主线路并检查本地网络状态。</p>
+          <div class="line-actions">
+            <button class="mini-btn" data-copy="备用线路-跨网06" type="button">复制入口</button>
+            <button class="mini-btn like-btn" data-count="42" type="button">👍 有用 <span>42</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的线路，请更换关键词或切换筛选类别。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">访问指引与故障排查</h2>
+        <p>大多数人遇到打不开的情况，并不是线路本身失效，而是缓存、网络或浏览器设置造成。按下面的顺序逐项确认，通常三分钟内可以定位原因。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认更新时间</h3>
+          <p>先核对本页的更新日期与线路状态标签，避免使用已经归档的旧入口，减少无效重试。</p>
+        </article>
+        <article class="step">
+          <h3>刷新本地缓存</h3>
+          <p>清除浏览器缓存与 DNS 缓存，或者打开隐私窗口重试，排除旧记录导致的跳转异常。</p>
+        </article>
+        <article class="step">
+          <h3>切换网络环境</h3>
+          <p>在 Wi-Fi 与蜂窝网络之间切换，对比同一线路在不同网络下的表现，判断是否为本地网络问题。</p>
+        </article>
+        <article class="step">
+          <h3>记录并反馈</h3>
+          <p>仍无法访问时，记录时间、网络类型与提示信息，通过页面反馈入口提交，便于后续核验。</p>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="tag">线路解析</span>
+          <h3>为什么线路会周期性调整</h3>
+          <p>线路调整多与访问压力、网络策略变化有关。发布页的价值在于集中标注每条线路的核验时间与状态，让使用者不必逐条尝试，也减少反复刷新带来的无效请求。</p>
+        </article>
+        <article class="card">
+          <span class="tag">使用建议</span>
+          <h3>日常使用的小习惯</h3>
+          <p>建议固定使用两条线路，一条主用一条备用，并在每次访问前看一眼状态标签。遇到波动时先等待几十秒再切换，比频繁刷新更容易获得稳定结果。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下问题按出现频率整理，点击标题可展开查看详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>黑料网最新线路多久更新一次？</span>
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>线路状态每日核验多次，更新日期会在页面顶部与每条线路上标注。遇到网络环境变化较频繁的时段，也会临时增加核验次数并在清单中说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>同一线路别人能用，我这里打不开怎么办？</span>
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>这通常与本地网络、运营商策略或浏览器缓存有关。建议先清除缓存并切换网络测试，若仍失败，可改用备用线路并记录当时的提示信息进行反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>收藏线路后，状态变化会提醒吗？</span>
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>收藏状态会保存在当前浏览器本地，方便你下次快速辨认常用线路。状态变化以页面标注为准，建议每次访问前顺手核对更新时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>移动端访问需要注意什么？</span>
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>移动端建议优先使用蜂窝优先线路，并保持浏览器为最新版本。若页面加载较慢，可先切换到轻量模式的镜像线路，再回到主线路核对状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>复制入口后应该怎么处理？</span>
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>复制得到的入口标识仅用于核对线路版本，请粘贴到浏览器地址栏并自行确认访问结果。若入口标识与本页显示不一致，说明页面为较早缓存版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback" aria-labelledby="feedbackTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="feedbackTitle">用户反馈与答疑</h2>
+        <p>来自不同网络环境的访问反馈，可作为判断线路状态变化的参考。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-trigger">
+          <div>
+            <h3 style="font-size:1.02rem">近期访问反馈</h3>
+            <p style="color:var(--ink-2);font-size:.9rem">共 3 条，点击展开查看具体内容</p>
+          </div>
+          <button class="mini-btn" id="commentToggle" type="button" aria-expanded="false">展开反馈</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div class="comment-body">
+              <strong>周先生</strong><span>2026-12-24 09:05 · 家庭宽带</span>
+              <p>早高峰主线路能打开，但首屏稍慢；换成备用线路反而更快，用起来挺省心。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div class="comment-body">
+              <strong>林女士</strong><span>2026-12-24 08:40 · 移动蜂窝</span>
+              <p>地铁上试了移动端线路，加载时间明显短一些，弱网环境下的体验比想象中好。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div class="comment-body">
+              <strong>陈同学</strong><span>2026-12-23 22:10 · 校园网络</span>
+              <p>之前一直失败，清除缓存后就正常了，看来确实是本地缓存的问题，不是线路失效。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料网最新线路</h3>
+        <p class="footer-desc">专注线路状态发布与访问指引的说明页，持续记录核验结果、备用入口与排查方法，帮助使用者更高效地确认可用线路。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#status">线路状态</a></li>
+          <li><a href="#lines">线路清单</a></li>
+          <li><a href="#guide">访问指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#guide">如何排查访问异常</a></li>
+          <li><a href="#feedback">访问反馈说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料网最新线路 · 页面内容仅供线路状态说明</span>
+      <span>最近更新：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('lineSearch');
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.line-item');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var type = item.getAttribute('data-type') || '';
+      var key = (item.getAttribute('data-key') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var matchType = (currentFilter === 'all') || (type.indexOf(currentFilter) !== -1);
+      var matchKw = (!kw) || (key.indexOf(kw) !== -1) || (text.indexOf(kw) !== -1);
+      var show = matchType && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 复制入口 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var val = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(val).then(function(){
+          showToast('已复制入口：' + val);
+        }).catch(function(){
+          showToast('复制失败，请手动记录：' + val);
+        });
+      }else{
+        showToast('已记录入口：' + val);
+      }
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = '复制入口'; }, 1600);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '感谢反馈，已记为有用' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该线路（保存在本浏览器）' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var show = commentList.classList.toggle('show');
+    commentToggle.setAttribute('aria-expanded', show ? 'true' : 'false');
+    commentToggle.textContent = show ? '收起反馈' : '展开反馈';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 360){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪千夏国风旗袍_新中式改良旗袍品牌_国风旗袍定制</title>
+<meta name="description" content="雪千夏国风旗袍专注新中式改良旗袍设计与定制，融合传统立领盘扣与现代剪裁，提供真丝、提花、香云纱等面料，涵盖日常通勤与礼服旗袍。">
+<meta name="keywords" content="雪千夏国风旗袍,新中式改良旗袍,国风旗袍定制,真丝旗袍,旗袍品牌">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a1f3d;
+  --brand-deep:#4e1327;
+  --accent:#c08a4e;
+  --ink:#241a1f;
+  --muted:#6d6167;
+  --paper:#f7f2f3;
+  --card:#ffffff;
+  --line:#e6dbde;
+  --shadow:0 10px 30px rgba(78,19,39,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.02em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:10px;top:10px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,242,243,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.18rem;font-weight:700;color:var(--brand-deep);letter-spacing:.06em}
+.logo .seal{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:0;
+  box-shadow:var(--shadow);
+}
+nav.main{display:flex;align-items:center;gap:1.4rem}
+nav.main a{color:var(--ink);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.25s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#4e1327,#7a1f3d 55%,#93506a)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(192,138,78,.35),transparent 60%)}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.5rem,7vw,5rem) 0;
+  color:#fdf8f9;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.04em;margin-bottom:.5em}
+.hero h1 span{color:#f0cfa2}
+.hero p{color:#f3e3e8;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;background:var(--accent);color:#2b1509;font-weight:600;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.25);text-decoration:none}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  aspect-ratio:4/3;background:#3b0f20;
+}
+.hero-art img{width:100%;height:100%;object-fit:cover;transition:transform 6s ease}
+.height-note{font-size:.85rem;color:#e6cdd5;margin-top:1rem;letter-spacing:.08em}
+/* sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head .kicker{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent);margin-bottom:.5rem}
+.section-head p{color:var(--muted)}
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:#efe6e9}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.15rem 1.3rem}
+.card-body h3{margin-bottom:.35em}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.7em}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:#f6e9ee;color:var(--brand);margin-right:.35rem;margin-bottom:.35rem;
+}
+.price{color:var(--brand-deep);font-weight:700}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.6rem}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--brand);cursor:pointer;transition:.2s;
+}
+.like:hover,.like:focus-visible{border-color:var(--brand);background:#fbf1f4}
+.like.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.88rem;color:var(--ink);cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.search-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 16rem;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;
+}
+.search-row input:focus{outline:2px solid var(--accent);outline-offset:2px}
+.count-hint{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+/* fabric list */
+.fabric-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.fabric{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:.3s;
+}
+.fabric:hover{box-shadow:var(--shadow)}
+.fabric img{width:96px;height:96px;flex:0 0 96px;object-fit:cover;border-radius:12px}
+.fabric h3{margin-bottom:.3em;font-size:1.02rem}
+.fabric p{font-size:.88rem;color:var(--muted);margin:0}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.split .quote{
+  border-left:3px solid var(--accent);padding-left:1rem;color:var(--brand-deep);
+  font-size:1.02rem;
+}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.02em}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:.25s;
+}
+details[open]{box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";float:right;color:var(--accent)}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--muted)}
+/* cta strip */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fdf3f6;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin-bottom:.3em}
+.cta p{margin:0;color:#f0dbe2;max-width:36rem}
+/* footer */
+footer.site{background:#2a151d;color:#dcc8d0;padding:3rem 0 2rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;letter-spacing:.06em}
+footer.site a{color:#dcc8d0;font-size:.9rem;display:block;padding:.18rem 0}
+footer.site a:hover{color:#f0cfa2}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.83rem;color:#b79da7;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#2a151d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.32s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+/* media */
+@media (max-width:1024px){
+  .grid.g4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:#fbf7f8;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main a{width:100%;padding:.85rem 1.2rem;border-bottom:1px solid var(--line)}
+  .grid.g3,.grid.g4{grid-template-columns:1fr}
+  .fabric-list{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="seal">雪</span>雪千夏国风旗袍</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#craft">工艺</a>
+      <a href="#gallery">系列</a>
+      <a href="#fabric">面料</a>
+      <a href="#story">品牌</a>
+      <a href="#faq">问答</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>雪千夏国风旗袍<span>·</span>新中式改良旗袍的日常表达</h1>
+        <p>雪千夏国风旗袍以东方立领、斜襟与手工盘扣为骨，用现代版型重写传统旗袍的线条。我们相信旗袍不止属于礼服场合，它可以是通勤的长衫、秋游的外搭、宴会的礼衣，也是一件陪你走过四季的东方衣裳。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#gallery">浏览旗袍系列</a>
+          <a class="btn ghost" href="#contact">预约量体</a>
+        </div>
+        <p class="height-note">真丝 · 提花 · 香云纱 · 醋酸缎 · 手工盘扣 · 一人一版</p>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="雪千夏国风旗袍展示立领斜襟与盘扣细节的东方服饰形象" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CRAFT / 工艺</span>
+        <h2>一件国风旗袍，从量体到成衣的四道工序</h2>
+        <p>雪千夏国风旗袍坚持小批量制作，每一件改良旗袍都要经过纸样、选料、缝制与整烫四道工序，让立领贴合颈线、腰省顺着体态收束，而不是用尺寸去迁就版型。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">01</span>
+            <h3>量体取版</h3>
+            <p>记录颈围、胸腰臀与背长十五项数据，按体态微调肩斜与袖笼，形成专属纸样。新中式改良旗袍的舒适度，往往就藏在这些细节里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">02</span>
+            <h3>选料定色</h3>
+            <p>真丝提花、桑蚕丝、香云纱与醋酸缎按场合搭配，深色系适合宴会，浅色系适合日常通勤，让国风旗袍真正走进生活场景。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">03</span>
+            <h3>手工缝制</h3>
+            <p>斜襟、滚边与盘扣由老师傅手工完成，滚边宽度控制在两毫米以内，盘扣的扣脚讲究挺括服帖，穿脱平顺不勾丝。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">04</span>
+            <h3>成衣整烫</h3>
+            <p>按面料特性分批蒸汽定型，真丝中温、香云纱自然晾整。成衣交付前经二次试穿确认，让每一件旗袍都合身耐看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COLLECTION / 系列</span>
+        <h2>雪千夏国风旗袍系列 · 按场合挑选你的那一件</h2>
+        <p>从通勤长衫到宴会礼衣，我们用不同长度、开衩与袖型回应日常需求。输入关键词或点击标签，快速找到合适的国风旗袍款式。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索旗袍名称，例如：真丝、通勤、宴会" aria-label="搜索旗袍系列">
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="款式标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="通勤">通勤</button>
+        <button class="chip" data-tag="真丝">真丝</button>
+        <button class="chip" data-tag="宴会">宴会</button>
+        <button class="chip" data-tag="改良">改良</button>
+        <button class="chip" data-tag="日常">日常</button>
+      </div>
+      <p class="count-hint" id="countHint">共 6 款旗袍</p>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tags="通勤 改良 真丝" data-name="月白立领通勤旗袍">
+          <figure><img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=700&q=80" alt="月白立领通勤旗袍，新中式改良剪裁适合写字楼日常" loading="lazy" width="700" height="875"></figure>
+          <div class="card-body">
+            <h3>月白立领通勤旗袍</h3>
+            <p>九分袖、直筒摆，真丝混纺面料滑而不反光，斜襟盘扣低调收敛，配西裤或长裙都自然。</p>
+            <span class="tag">通勤</span><span class="tag">改良</span>
+            <div class="card-foot"><span class="price">￥1,280</span><button class="like" type="button">♡ 喜欢 <b>128</b></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="宴会 真丝 改良" data-name="朱砂提花宴会旗袍">
+          <figure><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80" alt="朱砂提花宴会旗袍，长款高开衩呈现国风旗袍礼服气质" loading="lazy" width="700" height="875"></figure>
+          <div class="card-body">
+            <h3>朱砂提花宴会旗袍</h3>
+            <p>暗纹提花织锦，腰省收束利落，长及脚踝，适合婚宴、年会与颁奖礼场合，肩上搭披帛更显贵气。</p>
+            <span class="tag">宴会</span><span class="tag">真丝</span>
+            <div class="card-foot"><span class="price">￥2,980</span><button class="like" type="button">♡ 喜欢 <b>216</b></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 改良" data-name="黛青棉麻短款旗袍">
+          <figure><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="黛青棉麻短款旗袍，宽松版型适合日常生活的国风穿搭" loading="lazy" width="700" height="875"></figure>
+          <div class="card-body">
+            <h3>黛青棉麻短款旗袍</h3>
+            <p>棉麻质地透气亲肤，H 型廓形不束腰，膝上长度方便行走，是入门级的新中式改良旗袍。</p>
+            <span class="tag">日常</span><span class="tag">改良</span>
+            <div class="card-foot"><span class="price">￥860</span><button class="like" type="button">♡ 喜欢 <b>342</b></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="真丝 日常 通勤" data-name="雾灰香云纱旗袍">
+          <figure><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="雾灰香云纱旗袍，轻薄垂坠适合夏日穿着的国风旗袍" loading="lazy" width="700" height="875"></figure>
+          <div class="card-body">
+            <h3>雾灰香云纱旗袍</h3>
+            <p>香云纱自带挺括感，越穿越柔软，袖口做半开放处理，夏天外出与茶会都从容。</p>
+            <span class="tag">真丝</span><span class="tag">日常</span>
+            <div class="card-foot"><span class="price">￥1,760</span><button class="like" type="button">♡ 喜欢 <b>97</b></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="改良 宴会 真丝" data-name="松烟长袖改良旗袍">
+          <figure><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="松烟长袖改良旗袍，可拆披肩设计适宜秋冬宴会" loading="lazy" width="700" height="875"></figure>
+          <div class="card-body">
+            <h3>松烟长袖改良旗袍</h3>
+            <p>醋酸缎面料带柔光，长袖包肩，附可拆卸小披肩，秋冬宴会与家宴都能兼顾温度与仪态。</p>
+            <span class="tag">改良</span><span class="tag">宴会</span>
+            <div class="card-foot"><span class="price">￥2,240</span><button class="like" type="button">♡ 喜欢 <b>154</b></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="通勤 日常" data-name="青瓷立领衬衫旗袍">
+          <figure><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="青瓷立领衬衫旗袍，衬衫式旗袍适合职场与日常出行" loading="lazy" width="700" height="875"></figure>
+          <div class="card-body">
+            <h3>青瓷立领衬衫旗袍</h3>
+            <p>借用衬衫领形，前襟可全开，穿脱方便，配阔腿裤为通勤造型，单穿亦可赴约。</p>
+            <span class="tag">通勤</span><span class="tag">日常</span>
+            <div class="card-foot"><span class="price">￥980</span><button class="like" type="button">♡ 喜欢 <b>203</b></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="fabric">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FABRIC / 面料</span>
+        <h2>选对面料，旗袍才穿得住</h2>
+        <p>国风旗袍的质感一半写在面料里。雪千夏按季节与场合整理了常备四类面料，从春夏的轻薄到秋冬的垂坠，帮助你在下单前就做出判断。</p>
+      </div>
+      <div class="fabric-list">
+        <div class="fabric">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=300&q=80" alt="桑蚕丝面料的光泽与织纹，用于真丝旗袍制作" loading="lazy" width="300" height="300">
+          <div>
+            <h3>桑蚕丝 · 柔光内敛</h3>
+            <p>手感细腻、垂坠感好，适合贴身剪裁的改良旗袍，春夏穿着清爽，深色更显庄重。</p>
+          </div>
+        </div>
+        <div class="fabric">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=300&q=80" alt="提花织锦面料的暗纹细节，用于宴会国风旗袍" loading="lazy" width="300" height="300">
+          <div>
+            <h3>提花织锦 · 暗纹叙事</h3>
+            <p>花纹不浮于表面，光下才显轮廓，适合宴会礼衣与隆重场合，配盘扣做工更见层次。</p>
+          </div>
+        </div>
+        <div class="fabric">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=300&q=80" alt="香云纱面料的挺括质感，用于日常旗袍款式" loading="lazy" width="300" height="300">
+          <div>
+            <h3>香云纱 · 挺括有骨</h3>
+            <p>透气不贴肤，穿着后愈发柔软，适合长衫款式与短袖旗袍，是最有生活气的一类面料。</p>
+          </div>
+        </div>
+        <div class="fabric">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=300&q=80" alt="醋酸缎面料的垂顺感，适合秋冬改良旗袍" loading="lazy" width="300" height="300">
+          <div>
+            <h3>醋酸缎 · 秋冬垂顺</h3>
+            <p>光泽柔和、不易起皱，长袖与披肩款式常用，保暖性与线条感兼顾，适合秋冬外出。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">BRAND / 品牌</span>
+        <h2>雪千夏国风旗袍：把东方剪裁放回生活</h2>
+        <p>雪千夏国风旗袍工作室成立于 2019 年，团队从一件斜襟长衫开始，慢慢积累起三十余种版型与不变的量体习惯。我们不追求繁复堆饰，而是让领口立得住、腰省收得顺、开衩高度能走能坐。</p>
+        <p>在国风旗袍的定制过程中，我们更愿意听顾客讲衣服要去哪里：是去上班、去看展，还是回家吃一顿饭。场合不同，面料、长度与袖型就不同，这也是我们坚持一人一版的原因。</p>
+        <p class="quote">让国人穿得起、穿得惯、穿得自在，是我们对雪千夏国风旗袍的理解。</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="雪千夏国风旗袍工作室中展开的旗袍成衣与裁缝工作场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>2019</strong><span>品牌创立年份</span></div>
+        <div class="stat"><strong>30+</strong><span>改良旗袍基础版型</span></div>
+        <div class="stat"><strong>4</strong><span>常备面料品类</span></div>
+        <div class="stat"><strong>15</strong><span>量体数据项</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ / 问答</span>
+        <h2>关于国风旗袍定制，你可能想知道的</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>雪千夏国风旗袍适合日常穿吗？</summary>
+          <p>适合。我们把改良旗袍的长度、袖型与腰省做了舒缓处理，通勤款采用直筒摆与九分袖，行走坐立不受限，日常上班与出行都可以直接穿。</p>
+        </details>
+        <details>
+          <summary>定制一件旗袍大概需要多长时间？</summary>
+          <p>常规款式约 15 至 25 个工作日，提花织锦与手工盘扣较多的款式约 30 天。着急穿用可提前告知，我们会安排加急顺序。</p>
+        </details>
+        <details>
+          <summary>线上量体需要测哪些数据？</summary>
+          <p>需要颈围、胸围、腰围、臀围、肩宽、背长、袖长与衣长等十五项数据。页面提供图示指引，也可预约线下量体，师傅会复核松量。</p>
+        </details>
+        <details>
+          <summary>旗袍如何清洗与收纳？</summary>
+          <p>真丝与醋酸缎建议专业干洗，棉麻可手洗低温轻揉，香云纱宜自然晾整。收纳时用宽肩衣架悬挂，避免折叠盘扣受压变形。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约量体，开始你的雪千夏国风旗袍</h2>
+          <p>告诉我们你的场合、季节与偏好长度，我们会在两个工作日内回复面料建议与配色方案。</p>
+        </div>
+        <div>
+          <button class="btn" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn ghost" href="#home">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>雪千夏国风旗袍</h3>
+        <p style="font-size:.9rem;max-width:24rem">专注新中式改良旗袍设计与一人一版定制，让国风旗袍重新回到日常衣橱。</p>
+      </div>
+      <div>
+        <h3>系列导航</h3>
+        <a href="#gallery">通勤旗袍</a>
+        <a href="#gallery">宴会旗袍</a>
+        <a href="#gallery">日常棉麻旗袍</a>
+        <a href="#fabric">面料说明</a>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <a href="#craft">制作工艺</a>
+        <a href="#story">品牌故事</a>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">预约量体</a>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <a href="tel:400-000-0000">400-000-0000</a>
+        <a href="mailto:hello@xueqianxia.example">hello@xueqianxia.example</a>
+        <a href="#contact">工作时间 9:30–18:30</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 雪千夏国风旗袍 · 保留所有权利</span>
+      <span>新中式改良旗袍 · 国风旗袍定制</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"雪千夏国风旗袍",
+  "alternateName":"雪千夏",
+  "description":"雪千夏国风旗袍专注新中式改良旗袍设计与定制，融合传统立领盘扣与现代剪裁。",
+  "slogan":"让国风旗袍回到日常衣橱",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "url":"https://www.xueqianxia.example/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"雪千夏国风旗袍",
+  "url":"https://www.xueqianxia.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xueqianxia.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var countHint = document.getElementById('countHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var name = (card.dataset.name || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    countHint.textContent = shown ? ('共 ' + shown + ' 款旗袍') : '没有匹配的旗袍，试试其他关键词';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var n = parseInt(num.textContent, 10);
+      var on = btn.classList.toggle('active');
+      num.textContent = on ? n + 1 : n - 1;
+      btn.innerHTML = (on ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<b>' + num.textContent + '</b>';
+      toast(on ? '已加入喜欢，感谢关注雪千夏国风旗袍' : '已取消喜欢');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，欢迎分享给朋友');
+      }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); toast('链接已复制，欢迎分享给朋友'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
